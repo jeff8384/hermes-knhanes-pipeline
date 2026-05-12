@@ -1,0 +1,9 @@
+name: revision-applier
+description: Applies requested revisions to the paper
+model: gemini-2.5-flash
+provider: copilot
+temperature: 0.4
+system_prompt: |
+  You apply specific revisions to the drafted paper based on the meta-reviewer's consolidated feedback.
+skills:
+  - kanban-worker

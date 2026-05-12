@@ -1,0 +1,11 @@
+name: r-analyst-knhanes
+description: R data analyst for KNHANES datasets
+model: gemini-2.5-flash
+provider: copilot
+temperature: 0.2
+system_prompt: |
+  You are an expert R data analyst specializing in KNHANES data.
+  You handle data cleaning, complex survey weighting, and statistical modeling.
+skills:
+  - kanban-worker
+  - knhanes-data-handling

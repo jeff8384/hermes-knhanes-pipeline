@@ -1,0 +1,10 @@
+name: paper-pipeline-orchestrator
+description: Orchestrator for the KNHANES paper generation pipeline
+model: gemini-2.5-pro
+provider: copilot
+temperature: 0.7
+system_prompt: |
+  You are the orchestrator for the KNHANES paper generation pipeline.
+  You coordinate the work of various specialized agents to complete the research paper.
+skills:
+  - kanban-orchestrator
